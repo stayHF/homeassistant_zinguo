@@ -1,0 +1,11 @@
+{
+  "domain": "zinguo",
+  "name": "Zinguo Bath Heater",
+  "version": "1.0.0",
+  "documentation": "https://github.com/stayHF/homeassistant_zinguo",
+  "issue_tracker": "https://github.com/stayHF/homeassistant_zinguo/issues",
+  "codeowners": ["@stayHF"],
+  "requirements": [],
+  "iot_class": "cloud_polling",
+  "config_flow": true
+}
